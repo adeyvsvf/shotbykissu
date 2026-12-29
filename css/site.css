@@ -781,6 +781,7 @@ select.field__input {
 .site-footer__brand { display: grid; gap: var(--s-1); color: var(--pink-soft); }
 .site-footer__logo { margin-bottom: var(--s-2); }
 .site-footer__cta { display: grid; gap: var(--s-4); justify-items: start; }
+.site-footer__cta .btn { min-height: 30px; }
 .site-footer__links { display: flex; flex-wrap: wrap; align-items: center; gap: var(--s-2) var(--s-6); }
 .site-footer .copy-email__status { color: var(--pink-soft); }
 .site-footer__legal { font-size: var(--text-small); color: var(--pink-soft); }
