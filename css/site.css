@@ -337,7 +337,8 @@ a { color: inherit; }
   overflow: hidden;
 }
 .hero__media { position: absolute; inset: 0; z-index: -1; }
-.hero__video { width: 100%; height: 100%; object-fit: cover; }
+.hero__video { width: 100%; height: 100%; object-fit: cover; object-position: center center; }
+@media (min-width: 960px) { .hero__video { object-position: center 30%; } }
 .hero__media::after {
   content: "";
   position: absolute;
