@@ -667,9 +667,9 @@ a { color: inherit; }
 }
 .about__sign-logo [aria-hidden] {
   position: relative;
-  top: -0.0375em;
+  top: 0.15em;
 }
-.logo-mark--sign { --w: 5.5em; }
+.logo-mark--sign { --w: 3em; }
 .logo-mark--footer { --w: 9em; }
 @media (min-width: 960px) {
   .about { grid-template-columns: 5fr 7fr; column-gap: var(--s-9); }
