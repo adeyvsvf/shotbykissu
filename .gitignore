@@ -2,5 +2,5 @@
 node_modules/
 *.log
 
-# Original media (too large for git; build web versions with scripts/build-media.sh)
-assets/nunu/
+# Non-deployment files (source media, docs, scripts, unused assets)
+extras/
